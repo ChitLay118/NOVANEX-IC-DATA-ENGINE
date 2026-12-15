@@ -1,0 +1,6 @@
+{
+  "name": "NOVANEX IC Data Engine",
+  "description": "Automated multi-source mobile hardware and memory IC data collection, normalization, validation, and GitHub Raw publishing platform by NOVANEX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

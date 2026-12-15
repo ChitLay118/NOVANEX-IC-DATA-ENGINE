@@ -1,0 +1,13 @@
+{
+  "dataset": "emmc",
+  "memory_type": "eMMC",
+  "schema_version": "1.0.0",
+  "database_version": "1.0.0",
+  "generated_at": "2026-12-15T09:26:21Z",
+  "record_count": 0,
+  "files": {
+    "records_json": "emmc/records.json",
+    "records_csv": "emmc/records.csv"
+  },
+  "manufacturers": []
+}

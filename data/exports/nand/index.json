@@ -1,0 +1,13 @@
+{
+  "dataset": "nand",
+  "memory_type": "NAND",
+  "schema_version": "1.0.0",
+  "database_version": "1.0.0",
+  "generated_at": "2026-12-15T09:26:21Z",
+  "record_count": 0,
+  "files": {
+    "records_json": "nand/records.json",
+    "records_csv": "nand/records.csv"
+  },
+  "manufacturers": []
+}

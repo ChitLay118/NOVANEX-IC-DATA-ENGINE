@@ -1,0 +1,171 @@
+{
+  "generated_at": "2026-12-15T09:26:22Z",
+  "total_sources": 15,
+  "sources": [
+    {
+      "source_id": "github_ic_repositories",
+      "source_name": "GitHub Public Hardware & IC Repositories",
+      "connector_type": "GitHubCollector",
+      "enabled": true,
+      "status": "NOT_CONFIGURED",
+      "reason": "No GitHub repositories configured in config/sources.yaml and topic discovery is disabled.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "samsung_semiconductor",
+      "source_name": "Samsung Semiconductor Public Memory Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for Samsung Semiconductor. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "sk_hynix",
+      "source_name": "SK hynix Public Memory Product Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for SK hynix. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "micron_technology",
+      "source_name": "Micron Technology Memory & Storage Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for Micron. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "kioxia_corporation",
+      "source_name": "Kioxia Flash & UFS Product Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for Kioxia. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "western_digital_sandisk",
+      "source_name": "Western Digital / SanDisk Embedded Flash Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for Western Digital / SanDisk. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "kingston_technology",
+      "source_name": "Kingston Embedded Memory Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for Kingston. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "ymtc_storage",
+      "source_name": "YMTC 3D NAND & Embedded Storage Catalog",
+      "connector_type": "OfficialManufacturerCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "No public catalog feed_url configured for YMTC. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "aiflasher_ic_references",
+      "source_name": "AIFlasher IC References",
+      "connector_type": "PublicDatabaseCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "Public database 'AIFlasher IC References' has no permitted dataset_url configured.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "nanddb_public",
+      "source_name": "NANDDB Public Flash Reference",
+      "connector_type": "PublicDatabaseCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "Public database 'NANDDB Public Flash Reference' has no permitted dataset_url configured.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "public_mobile_repair_refs",
+      "source_name": "Public Mobile Repair & Hardware Reference Datasets",
+      "connector_type": "PublicDatabaseCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "Public database 'Public Mobile Repair & Hardware Reference Datasets' has no permitted dataset_url configured.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "smartphone_specs_feed",
+      "source_name": "Public Smartphone Specifications Registry",
+      "connector_type": "SmartphoneSpecsCollector",
+      "enabled": false,
+      "status": "NOT_CONFIGURED",
+      "reason": "Smartphone specs dataset_url is not configured.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "official_datasheets_index",
+      "source_name": "Semiconductor Datasheet Metadata & Link Indexer",
+      "connector_type": "DatasheetCollector",
+      "enabled": true,
+      "status": "READY",
+      "reason": "Datasheet indexer ready (no manifest entries yet).",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "manual_csv_imports",
+      "source_name": "Maintainer CSV Import Directory",
+      "connector_type": "CSVImportCollector",
+      "enabled": true,
+      "status": "READY",
+      "reason": "CSV import pipeline ready.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    },
+    {
+      "source_id": "manual_json_imports",
+      "source_name": "Maintainer JSON/YAML Import Directory",
+      "connector_type": "JSONImportCollector",
+      "enabled": true,
+      "status": "READY",
+      "reason": "JSON/YAML import pipeline ready.",
+      "warnings": [],
+      "errors": [],
+      "checked_at": "2026-12-15T09:26:22Z"
+    }
+  ]
+}

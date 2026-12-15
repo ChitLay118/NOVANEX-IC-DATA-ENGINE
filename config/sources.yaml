@@ -1,0 +1,331 @@
+# NOVANEX IC DATA ENGINE — Multi-Source Registry
+# Every source entry strictly enforces the 14 required registry fields.
+# Disabled or unconfigured sources are reported accurately and never halt the pipeline.
+
+sources:
+  # ---------------------------------------------------------------------------
+  # A. Open-Source GitHub Repositories
+  # ---------------------------------------------------------------------------
+  - source_id: "github_ic_repositories"
+    source_name: "GitHub Public Hardware & IC Repositories"
+    source_type: "github_repository"
+    source_url: "https://api.github.com"
+    connector_type: "GitHubCollector"
+    enabled: true
+    update_frequency: "daily"
+    license: "Per-repository open-source license"
+    attribution_required: true
+    redistribution_allowed: true
+    authentication_required: false
+    configuration:
+      repositories: []
+      # Example configurable entries (add owner/repo or full URLs):
+      # - repo: "owner/mobile-ic-database"
+      #   branch: "main"
+      #   paths: ["data/", "ic/"]
+      #   record_kind: "ic"
+      discovery_topics:
+        - "emmc-database"
+        - "ufs-database"
+        - "nand-database"
+        - "mobile-hardware-database"
+      allow_topic_discovery: false
+      max_files_per_repo: 50
+      state_file: "data/raw/github/_state.json"
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  # ---------------------------------------------------------------------------
+  # B. Official Semiconductor Manufacturers
+  # ---------------------------------------------------------------------------
+  - source_id: "samsung_semiconductor"
+    source_name: "Samsung Semiconductor Public Memory Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://semiconductor.samsung.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Samsung Semiconductor Terms of Use"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "Samsung Semiconductor"
+      product_families: ["eMMC", "UFS", "uMCP", "LPDDR", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "sk_hynix"
+    source_name: "SK hynix Public Memory Product Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.skhynix.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "SK hynix Website Terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "SK hynix"
+      product_families: ["eMMC", "UFS", "uMCP", "LPDDR", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "micron_technology"
+    source_name: "Micron Technology Memory & Storage Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.micron.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Micron Legal Terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "Micron"
+      product_families: ["eMMC", "eMCP", "UFS", "uMCP", "LPDDR", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "kioxia_corporation"
+    source_name: "Kioxia Flash & UFS Product Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.kioxia.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Kioxia Terms of Use"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "Kioxia"
+      product_families: ["eMMC", "UFS", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "western_digital_sandisk"
+    source_name: "Western Digital / SanDisk Embedded Flash Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.westerndigital.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Western Digital Terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "Western Digital / SanDisk"
+      product_families: ["eMMC", "UFS", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "kingston_technology"
+    source_name: "Kingston Embedded Memory Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.kingston.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Kingston Terms of Use"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "Kingston"
+      product_families: ["eMMC", "eMCP", "UFS", "LPDDR"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "ymtc_storage"
+    source_name: "YMTC 3D NAND & Embedded Storage Catalog"
+    source_type: "official_manufacturer"
+    source_url: "https://www.ymtc.com"
+    connector_type: "OfficialManufacturerCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "YMTC Website Terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manufacturer: "YMTC"
+      product_families: ["eMMC", "UFS", "NAND"]
+      feed_url: ""
+      feed_format: "json"
+      requires_explicit_endpoint: true
+      notes: "Configure a permitted public catalog feed or authorized export URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  # ---------------------------------------------------------------------------
+  # C. Public IC and Mobile Repair Databases
+  # ---------------------------------------------------------------------------
+  - source_id: "aiflasher_ic_references"
+    source_name: "AIFlasher IC References"
+    source_type: "public_ic_database"
+    source_url: ""
+    connector_type: "PublicDatabaseCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Source-specific terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      adapter_name: "aiflasher"
+      dataset_url: ""
+      dataset_format: "json"
+      notes: "No verified public unauthenticated API endpoint configured. Provide an authorized dataset export URL to activate."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "nanddb_public"
+    source_name: "NANDDB Public Flash Reference"
+    source_type: "public_ic_database"
+    source_url: ""
+    connector_type: "PublicDatabaseCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Source-specific terms"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      adapter_name: "nanddb"
+      dataset_url: ""
+      dataset_format: "json"
+      notes: "Inspect public dataset availability and configure permitted download URL before enabling."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  - source_id: "public_mobile_repair_refs"
+    source_name: "Public Mobile Repair & Hardware Reference Datasets"
+    source_type: "public_repair_database"
+    source_url: ""
+    connector_type: "PublicDatabaseCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Open / Community License"
+    attribution_required: true
+    redistribution_allowed: true
+    authentication_required: false
+    configuration:
+      adapter_name: "repair_reference"
+      dataset_url: ""
+      dataset_format: "json"
+      notes: "Provide an open-licensed JSON/CSV repair reference endpoint to enable automated sync."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  # ---------------------------------------------------------------------------
+  # D. Smartphone Specification Databases
+  # ---------------------------------------------------------------------------
+  - source_id: "smartphone_specs_feed"
+    source_name: "Public Smartphone Specifications Registry"
+    source_type: "smartphone_specs"
+    source_url: ""
+    connector_type: "SmartphoneSpecsCollector"
+    enabled: false
+    update_frequency: "weekly"
+    license: "Source-specific terms"
+    attribution_required: true
+    redistribution_allowed: true
+    authentication_required: false
+    configuration:
+      dataset_url: ""
+      dataset_format: "json"
+      create_ic_relationships: false  # Never infer physical IC from general specs
+      notes: "General smartphone specifications are stored separately and never treated as proof of exact installed IC."
+    last_sync: null
+    last_status: "NOT_CONFIGURED"
+
+  # ---------------------------------------------------------------------------
+  # E. Datasheet Indexing Collector
+  # ---------------------------------------------------------------------------
+  - source_id: "official_datasheets_index"
+    source_name: "Semiconductor Datasheet Metadata & Link Indexer"
+    source_type: "datasheet_index"
+    source_url: ""
+    connector_type: "DatasheetCollector"
+    enabled: true
+    update_frequency: "weekly"
+    license: "Manufacturer Copyright (Links & Metadata Only Unless Permitted)"
+    attribution_required: true
+    redistribution_allowed: false
+    authentication_required: false
+    configuration:
+      manifest_file: "imports/datasheets_index.json"
+      download_pdfs_when_permitted: true
+      verify_remote_urls: false
+      raw_output_dir: "data/raw/datasheets"
+    last_sync: null
+    last_status: "READY"
+
+  # ---------------------------------------------------------------------------
+  # F. Maintainer CSV / JSON Import Channels
+  # ---------------------------------------------------------------------------
+  - source_id: "manual_csv_imports"
+    source_name: "Maintainer CSV Import Directory"
+    source_type: "manual_csv"
+    source_url: "file://imports/"
+    connector_type: "CSVImportCollector"
+    enabled: true
+    update_frequency: "on_demand"
+    license: "NOVANEX Open Data Contribution License"
+    attribution_required: true
+    redistribution_allowed: true
+    authentication_required: false
+    configuration:
+      import_dir: "imports"
+      file_pattern: "*.csv"
+      recursive: false
+      exclude_dir: "templates"
+    last_sync: null
+    last_status: "READY"
+
+  - source_id: "manual_json_imports"
+    source_name: "Maintainer JSON/YAML Import Directory"
+    source_type: "manual_json"
+    source_url: "file://imports/"
+    connector_type: "JSONImportCollector"
+    enabled: true
+    update_frequency: "on_demand"
+    license: "NOVANEX Open Data Contribution License"
+    attribution_required: true
+    redistribution_allowed: true
+    authentication_required: false
+    configuration:
+      import_dir: "imports"
+      file_patterns: ["*.json", "*.yaml", "*.yml"]
+      recursive: false
+      exclude_dir: "templates"
+    last_sync: null
+    last_status: "READY"

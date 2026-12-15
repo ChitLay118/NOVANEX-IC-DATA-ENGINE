@@ -1,0 +1,98 @@
+# NOVANEX IC DATA ENGINE — Canonical Schema & Verification Rules
+schema_version: "1.0.0"
+
+memory_types:
+  - "eMMC"
+  - "eMCP"
+  - "UFS"
+  - "uMCP"
+  - "NAND"
+  - "LPDDR"
+  - "RAM"
+
+supported_smartphone_brands:
+  - "Samsung"
+  - "Xiaomi"
+  - "Redmi"
+  - "POCO"
+  - "OPPO"
+  - "Realme"
+  - "Vivo"
+  - "iQOO"
+  - "OnePlus"
+  - "Huawei"
+  - "Honor"
+  - "Tecno"
+  - "Infinix"
+  - "itel"
+  - "Motorola"
+  - "Lenovo"
+  - "Nokia"
+  - "Google Pixel"
+  - "Sony"
+  - "ASUS"
+  - "ZTE"
+  - "Other"
+
+supported_ic_manufacturers:
+  - "Samsung Semiconductor"
+  - "SK hynix"
+  - "Micron"
+  - "Kioxia"
+  - "Western Digital / SanDisk"
+  - "Kingston"
+  - "YMTC"
+  - "Toshiba"
+  - "Winbond"
+  - "Macronix"
+  - "GigaDevice"
+  - "Nanya"
+  - "Other"
+
+verification_states:
+  - "UNVERIFIED"
+  - "SOURCE_CONFIRMED"
+  - "DATASHEET_VERIFIED"
+  - "BOARD_VERIFIED"
+  - "CONFLICTING"
+  - "REJECTED"
+
+evidence_types:
+  - "COMMUNITY_CONTRIBUTION"
+  - "OPEN_REPOSITORY"
+  - "PUBLIC_REPAIR_REFERENCE"
+  - "DEVICE_SPEC_SHEET"
+  - "MANUFACTURER_PRODUCT_PAGE"
+  - "OFFICIAL_DATASHEET"
+  - "BOARD_TEARDOWN_LOG"
+  - "ISP_PINOUT_VERIFIED"
+  - "MANUAL_MAINTAINER_IMPORT"
+
+# Deterministic confidence scoring rules (never AI guesses).
+# Score range: 0.00 to 1.00. Multiple independent sources NEVER elevate
+# a record to verified without primary/official or board-level evidence.
+confidence_rules:
+  base_by_evidence:
+    COMMUNITY_CONTRIBUTION: 0.35
+    OPEN_REPOSITORY: 0.45
+    PUBLIC_REPAIR_REFERENCE: 0.55
+    DEVICE_SPEC_SHEET: 0.40
+    MANUFACTURER_PRODUCT_PAGE: 0.80
+    OFFICIAL_DATASHEET: 0.92
+    BOARD_TEARDOWN_LOG: 0.90
+    ISP_PINOUT_VERIFIED: 0.95
+    MANUAL_MAINTAINER_IMPORT: 0.65
+  bonuses:
+    has_official_datasheet_url: 0.05
+    has_complete_electrical_specs: 0.03
+  penalties:
+    has_unresolved_conflict: -0.30
+    missing_capacity_or_interface: -0.10
+
+connector_statuses:
+  - "READY"
+  - "NOT_CONFIGURED"
+  - "API_UNAVAILABLE"
+  - "AUTH_REQUIRED"
+  - "ACCESS_RESTRICTED"
+  - "SOURCE_UNAVAILABLE"

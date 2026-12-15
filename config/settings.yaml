@@ -1,0 +1,62 @@
+# NOVANEX IC DATA ENGINE — Global Settings
+project:
+  name: "NOVANEX IC DATA ENGINE"
+  organization: "NOVANEX"
+  schema_version: "1.0.0"
+  database_version: "1.0.0"
+
+distribution:
+  repo_owner: "NOVANEX"
+  repo_name: "NOVANEX-IC-DATA-ENGINE"
+  branch: "main"
+  raw_base_url_template: "https://raw.githubusercontent.com/{owner}/{repo}/{branch}/data/exports"
+  release_base_url_template: "https://github.com/{owner}/{repo}/releases/latest/download"
+  max_raw_file_bytes: 26214400  # 25 MB threshold before recommending GitHub Releases
+
+paths:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  normalized_dir: "data/normalized"
+  master_dir: "data/master"
+  master_db: "data/master/novanex_ic_database.sqlite"
+  exports_dir: "data/exports"
+  imports_dir: "imports"
+  reports_dir: "reports"
+  config_dir: "config"
+
+http:
+  user_agent: "NOVANEX-IC-DATA-ENGINE/1.0 (+https://github.com/NOVANEX/NOVANEX-IC-DATA-ENGINE)"
+  timeout_seconds: 20
+  max_retries: 3
+  backoff_base_seconds: 1.5
+  max_download_bytes: 52428800  # 50 MB hard cap per remote file
+  respect_robots_txt: true
+  rate_limit_min_remaining: 5
+
+github:
+  api_base_url: "https://api.github.com"
+  raw_base_url: "https://raw.githubusercontent.com"
+  token_env_var: "GITHUB_TOKEN"
+  per_page: 100
+  max_pages: 10
+  supported_extensions:
+    - ".json"
+    - ".csv"
+    - ".yaml"
+    - ".yml"
+    - ".xml"
+    - ".txt"
+    - ".tsv"
+
+database:
+  backup_before_sync: true
+  backup_retention_count: 5
+  enable_fts5: true
+  busy_timeout_ms: 5000
+
+security:
+  allowed_url_schemes:
+    - "https"
+    - "http"
+  max_csv_field_bytes: 1048576  # 1 MB per CSV cell
+  max_import_records_per_file: 100000

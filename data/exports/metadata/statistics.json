@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-15T09:26:21Z",
+  "schema_version": "1.0.0",
+  "database_version": "1.0.0",
+  "counts": {
+    "integrated_circuits": 0,
+    "smartphone_devices": 0,
+    "manufacturers": 0,
+    "motherboard_revisions": 0,
+    "device_ic_relationships": 0,
+    "datasheets": 0,
+    "bga_pinout_references": 0,
+    "ic_cross_references": 0,
+    "source_records": 0,
+    "data_conflicts": 0,
+    "sources": 15
+  },
+  "by_memory_type": {},
+  "by_verification_status": {}
+}

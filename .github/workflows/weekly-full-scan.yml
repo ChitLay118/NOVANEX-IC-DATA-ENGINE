@@ -1,0 +1,70 @@
+name: Weekly Full Source Scan
+
+on:
+  schedule:
+    - cron: "30 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novanex-data-mutation
+  cancel-in-progress: false
+
+jobs:
+  weekly-full-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: python -m pip install --no-cache-dir -r requirements.txt
+
+      - name: Run source availability health check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python main.py health-check
+
+      - name: Run full source scan & link verification
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NOVANEX_REPO_OWNER: ${{ github.repository_owner }}
+          NOVANEX_REPO_NAME: ${{ github.event.repository.name }}
+        run: python main.py full-scan
+
+      - name: Validate database and exports
+        run: |
+          python main.py validate
+          python scripts/check_sqlite_integrity.py
+          python scripts/validate_exports.py
+
+      - name: Commit reconciled data and health reports when changed
+        run: |
+          git config user.name "novanex-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ reports/
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(data): weekly full source scan [skip ci]"
+            git push
+          else
+            echo "No changes after weekly full scan."
+          fi
+
+      - name: Report scan status
+        if: always()
+        run: |
+          if [ -f reports/latest-sync.md ]; then
+            cat reports/latest-sync.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "${{ job.status }}" != "success" ]; then
+            echo "::error::Weekly full scan failed. Check reports/source-health.json."
+          fi

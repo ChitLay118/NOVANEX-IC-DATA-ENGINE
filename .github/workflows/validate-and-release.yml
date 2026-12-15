@@ -1,0 +1,84 @@
+name: Validate and Release Database
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      create_release:
+        description: "Publish GitHub Release with SQLite & export metadata"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novanex-validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: python -m pip install --no-cache-dir -r requirements.txt
+
+      - name: Run automated unit & integration tests
+        run: pytest -v
+
+      - name: Ensure database & export artifacts are up-to-date and valid
+        run: |
+          python main.py export
+          python main.py validate
+          python scripts/check_sqlite_integrity.py
+          python scripts/validate_exports.py
+
+  publish-release:
+    needs: validate-and-test
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.create_release == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate release notes and tag version
+        run: |
+          python scripts/generate_release_notes.py
+          TAG="${GITHUB_REF_NAME}"
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            TAG="db-$(date -u +%Y%m%d-%H%M%S)"
+          fi
+          echo "RELEASE_TAG=$TAG" >> "$GITHUB_ENV"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          name: "NOVANEX IC Database ${{ env.RELEASE_TAG }}"
+          body_path: reports/release-notes.md
+          files: |
+            data/master/novanex_ic_database.sqlite
+            data/exports/metadata/manifest.json
+            data/exports/metadata/checksums.json
+            data/exports/metadata/database-version.json

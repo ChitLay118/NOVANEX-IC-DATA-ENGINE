@@ -1,0 +1,5 @@
+# Pinned Python dependencies for NOVANEX IC DATA ENGINE
+PyYAML==6.0.2
+requests==2.32.3
+beautifulsoup4==4.12.3
+pytest==8.3.4

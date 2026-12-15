@@ -1,0 +1,13 @@
+{
+  "dataset": "umcp",
+  "memory_type": "uMCP",
+  "schema_version": "1.0.0",
+  "database_version": "1.0.0",
+  "generated_at": "2026-12-15T09:26:21Z",
+  "record_count": 0,
+  "files": {
+    "records_json": "umcp/records.json",
+    "records_csv": "umcp/records.csv"
+  },
+  "manufacturers": []
+}
