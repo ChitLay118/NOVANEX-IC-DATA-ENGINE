@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:26:21Z",
+  "generated_at": "2026-12-15T12:31:08Z",
   "algorithm": "sha256",
   "file_count": 30,
   "files": {
@@ -20,7 +20,7 @@
       "size_bytes": 129
     },
     "emmc/index.json": {
-      "sha256": "83b247409c2c89191845fb27dc506f03795e0638d5810a3fa5e45cf7fdd662ad",
+      "sha256": "102e382f8898f9f4143bbf7141df0888d15ce4cea6568973747aca589f6a92ad",
       "size_bytes": 292
     },
     "emmc/records.csv": {
@@ -28,7 +28,7 @@
       "size_bytes": 300
     },
     "emmc/records.json": {
-      "sha256": "afc766ed155c81722f92b24b9f8004f235163af180d3803c49bb488922f1db9a",
+      "sha256": "39ffb89b51d068aeb6c5d04905b900f181f37fa44fc291c807a157c9335222ec",
       "size_bytes": 129
     },
     "lpddr/index.json": {
@@ -48,19 +48,19 @@
       "size_bytes": 113
     },
     "metadata/database-version.json": {
-      "sha256": "748d7d668a5a9c6957c911112ebda29bd7e2e9ba1a32cb82a1cb92d5bcca0242",
+      "sha256": "393e97fa11ac1fe30dc544cce7070b61806bc78f31769b997312c42715dddf6f",
       "size_bytes": 331
     },
     "metadata/manifest.json": {
-      "sha256": "75d65e9bec18785eacf9a0705a489da603aaae34ea60077b7f32bed884db9979",
-      "size_bytes": 1841
+      "sha256": "b6a8e211fda472c33bccef88d0ce2ef060dd125dfad26907b24eb85b43dae2cc",
+      "size_bytes": 1847
     },
     "metadata/source-status.json": {
-      "sha256": "7a793250156b4fb49900786e97c5f489cc811663342b9b1461447077335811d6",
+      "sha256": "97bbd39279cc1fdb42e36fd60f32b3b0f0d619fe86528157635dd0503af56768",
       "size_bytes": 5443
     },
     "metadata/statistics.json": {
-      "sha256": "18186fb35d6ed73796144715835abaa0ca7e58a788b54b39f8816e711e5eff65",
+      "sha256": "ab3696d76709f3d05434a22cd4ee4a1d7e85f056f55a545f70a14f07a93bbe06",
       "size_bytes": 480
     },
     "nand/index.json": {
@@ -120,7 +120,7 @@
       "size_bytes": 129
     },
     "../master/novanex_ic_database.sqlite": {
-      "sha256": "4709c7a00de0c48e23cb1fe5e9b97dab74e850c7e8bba6be35a542a8875d4088",
+      "sha256": "bbbaaa1083365533c83f5c3086cc95e2d2ef22cc32b9c79836df1e63af9affe5",
       "size_bytes": 212992
     }
   }
