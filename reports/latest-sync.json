@@ -1,8 +1,8 @@
 {
-  "run_id": "run_a2d6a437f3a6",
+  "run_id": "run_331e20500e1c",
   "mode": "sync",
-  "started_at": "2026-12-16T14:00:42Z",
-  "finished_at": "2026-12-16T14:00:42Z",
+  "started_at": "2026-12-17T09:22:38Z",
+  "finished_at": "2026-12-17T09:22:38Z",
   "status": "SUCCESS",
   "sources_processed": 15,
   "sources_failed": 0,
