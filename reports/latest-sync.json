@@ -1,8 +1,8 @@
 {
-  "run_id": "run_4273b41f1797",
+  "run_id": "run_db73226ee8c0",
   "mode": "sync",
-  "started_at": "2026-12-18T09:14:52Z",
-  "finished_at": "2026-12-18T09:14:52Z",
+  "started_at": "2026-12-19T08:56:48Z",
+  "finished_at": "2026-12-19T08:56:48Z",
   "status": "SUCCESS",
   "sources_processed": 15,
   "sources_failed": 0,
