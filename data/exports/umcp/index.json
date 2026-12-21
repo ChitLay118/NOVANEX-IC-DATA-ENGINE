@@ -3,7 +3,7 @@
   "memory_type": "uMCP",
   "schema_version": "1.0.0",
   "database_version": "1.0.0",
-  "generated_at": "2026-12-20T10:17:50Z",
+  "generated_at": "2026-12-21T10:12:24Z",
   "record_count": 0,
   "files": {
     "records_json": "umcp/records.json",

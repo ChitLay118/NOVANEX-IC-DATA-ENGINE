@@ -1,8 +1,8 @@
 {
-  "run_id": "run_dc204208b161",
-  "mode": "full-scan",
-  "started_at": "2026-12-20T10:17:50Z",
-  "finished_at": "2026-12-20T10:17:50Z",
+  "run_id": "run_16acc19651fa",
+  "mode": "sync",
+  "started_at": "2026-12-21T10:12:24Z",
+  "finished_at": "2026-12-21T10:12:24Z",
   "status": "SUCCESS",
   "sources_processed": 15,
   "sources_failed": 0,
