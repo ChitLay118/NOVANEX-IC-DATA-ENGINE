@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:54:22Z",
+  "generated_at": "2026-12-23T09:40:13Z",
   "total_sources": 15,
   "enabled_sources": 4,
   "sources": [
@@ -10,7 +10,7 @@
       "connector_type": "PublicDatabaseCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -20,7 +20,7 @@
       "connector_type": "GitHubCollector",
       "enabled": true,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": true
     },
     {
@@ -30,7 +30,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -40,7 +40,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -50,7 +50,7 @@
       "connector_type": "CSVImportCollector",
       "enabled": true,
       "last_status": "READY",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": true
     },
     {
@@ -60,7 +60,7 @@
       "connector_type": "JSONImportCollector",
       "enabled": true,
       "last_status": "READY",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": true
     },
     {
@@ -70,7 +70,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -80,7 +80,7 @@
       "connector_type": "PublicDatabaseCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -90,7 +90,7 @@
       "connector_type": "DatasheetCollector",
       "enabled": true,
       "last_status": "READY",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -100,7 +100,7 @@
       "connector_type": "PublicDatabaseCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": true
     },
     {
@@ -110,7 +110,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -120,7 +120,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -130,7 +130,7 @@
       "connector_type": "SmartphoneSpecsCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": true
     },
     {
@@ -140,7 +140,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     },
     {
@@ -150,7 +150,7 @@
       "connector_type": "OfficialManufacturerCollector",
       "enabled": false,
       "last_status": "NOT_CONFIGURED",
-      "last_sync": "2026-12-22T09:54:22Z",
+      "last_sync": "2026-12-23T09:40:13Z",
       "redistribution_allowed": false
     }
   ]
