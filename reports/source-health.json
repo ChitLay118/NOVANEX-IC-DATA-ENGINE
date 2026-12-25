@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:55:45Z",
+  "generated_at": "2026-12-25T09:58:10Z",
   "total_sources": 15,
   "sources": [
     {
@@ -15,7 +15,7 @@
         "No GitHub repositories configured in config/sources.yaml and topic discovery is disabled."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "samsung_semiconductor",
@@ -30,7 +30,7 @@
         "No public catalog feed_url configured for Samsung Semiconductor. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "sk_hynix",
@@ -45,7 +45,7 @@
         "No public catalog feed_url configured for SK hynix. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "micron_technology",
@@ -60,7 +60,7 @@
         "No public catalog feed_url configured for Micron. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "kioxia_corporation",
@@ -75,7 +75,7 @@
         "No public catalog feed_url configured for Kioxia. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "western_digital_sandisk",
@@ -90,7 +90,7 @@
         "No public catalog feed_url configured for Western Digital / SanDisk. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "kingston_technology",
@@ -105,7 +105,7 @@
         "No public catalog feed_url configured for Kingston. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "ymtc_storage",
@@ -120,7 +120,7 @@
         "No public catalog feed_url configured for YMTC. Do not bypass auth/anti-bot controls; configure an authorized public feed URL to enable."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "aiflasher_ic_references",
@@ -135,7 +135,7 @@
         "Public database 'AIFlasher IC References' has no permitted dataset_url configured."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "nanddb_public",
@@ -150,7 +150,7 @@
         "Public database 'NANDDB Public Flash Reference' has no permitted dataset_url configured."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "public_mobile_repair_refs",
@@ -165,7 +165,7 @@
         "Public database 'Public Mobile Repair & Hardware Reference Datasets' has no permitted dataset_url configured."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "smartphone_specs_feed",
@@ -180,7 +180,7 @@
         "Smartphone specs dataset_url is not configured."
       ],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "official_datasheets_index",
@@ -193,7 +193,7 @@
       "skipped_unchanged": 0,
       "warnings": [],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "manual_csv_imports",
@@ -206,7 +206,7 @@
       "skipped_unchanged": 0,
       "warnings": [],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     },
     {
       "source_id": "manual_json_imports",
@@ -219,7 +219,7 @@
       "skipped_unchanged": 0,
       "warnings": [],
       "errors": [],
-      "checked_at": "2026-12-24T09:55:45Z"
+      "checked_at": "2026-12-25T09:58:10Z"
     }
   ]
 }
