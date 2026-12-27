@@ -1,10 +1,10 @@
 # NOVANEX IC DATA ENGINE — Latest Sync Report
 
-- **Run ID**: `run_45df52b290b2`
-- **Mode**: `sync`
+- **Run ID**: `run_f05e80feb3d1`
+- **Mode**: `full-scan`
 - **Status**: `SUCCESS`
-- **Started**: `2026-12-27T09:54:13Z`
-- **Finished**: `2026-12-27T09:54:13Z`
+- **Started**: `2026-12-27T11:19:17Z`
+- **Finished**: `2026-12-27T11:19:17Z`
 
 ## Change Summary
 
