@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-28T10:57:09Z",
-  "run_count": 18,
+  "generated_at": "2026-12-29T10:32:26Z",
+  "run_count": 19,
   "runs": [
+    {
+      "run_id": "run_08134ffe70d1",
+      "mode": "sync",
+      "started_at": "2026-12-29T10:32:25Z",
+      "finished_at": "2026-12-29T10:32:25Z",
+      "status": "SUCCESS",
+      "sources_processed": 15,
+      "sources_failed": 0,
+      "new_records": 0,
+      "updated_records": 0,
+      "unchanged_records": 0,
+      "duplicate_records": 0,
+      "conflict_records": 0,
+      "summary_json": "{\"run_id\": \"run_08134ffe70d1\", \"mode\": \"sync\", \"started_at\": \"2026-12-29T10:32:25Z\", \"finished_at\": \"2026-12-29T10:32:25Z\", \"status\": \"SUCCESS\", \"sources_processed\": 15, \"sources_failed\": 0, \"failed_sources\": [], \"new_records\": 0, \"updated_records\": 0, \"unchanged_records\": 0, \"duplicate_records\": 0, \"conflict_records\": 0, \"validation_errors\": 0, \"validation_warnings\": 0, \"manifest_datasets\": []}"
+    },
     {
       "run_id": "run_414bd25cfe28",
       "mode": "sync",
