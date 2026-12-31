@@ -2,10 +2,10 @@
   "project": "NOVANEX IC DATA ENGINE",
   "schema_version": "1.0.0",
   "database_version": "1.0.0",
-  "generated_at": "2026-12-30T10:24:07Z",
+  "generated_at": "2026-12-31T10:20:18Z",
   "master_sqlite": {
     "path": "data/master/novanex_ic_database.sqlite",
     "size_bytes": 225280,
-    "sha256": "218fad03210dc26341d3499f588fac224240d1f5a752784efe7a2daf685ecd04"
+    "sha256": "c411b8cc5c6677e46f748fbd9dfe58515736f21189438689199e4f2a1d641cc9"
   }
 }
